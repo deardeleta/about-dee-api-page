@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f3efe7;
+  color: #222;
+  line-height: 1.7;
+  padding: 40px;
+}
+
+header {
+  margin-bottom: 40px;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+header p {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+nav {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  background-color: #222;
+  color: white;
+  cursor: pointer;
+  border-radius: 999px;
+  transition: all 0.2s ease;
+  font-size: 0.95rem;
+}
+
+button:hover {
+  background-color: #444;
+  transform: translateY(-2px);
+}
+
+main {
+  max-width: 700px;
+}
+
+.content-section {
+  display: none;
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 36px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(4px);
+}
+
+.content-section.active {
+  display: block;
+}
+
+h2 {
+  margin-bottom: 16px;
+}
+
+p {
+  margin-bottom: 16px;
+}
+
+#weatherResult,
+#coffeeResult {
+  margin-top: 20px;
+}
+
+#coffeeResult img {
+  max-width: 100%;
+  width: 320px;
+  border-radius: 10px;
+  margin-top: 16px;
+}
+
+#weatherResult p,
+#coffeeResult p {
+  margin-bottom: 10px;
+}
+
+#coffeeResult h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+button:focus {
+  outline: 3px solid #b58b5f;
+  outline-offset: 3px;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  nav {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  .content-section {
+    padding: 24px;
+  }
+}

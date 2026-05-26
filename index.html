@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Dee</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>About Dee</h1>
+    <p>A personal page powered by weather and coffee APIs.</p>
+
+    <nav>
+      <button id="aboutBtn">About</button>
+      <button id="weatherBtn">Baltimore Weather</button>
+      <button id="coffeeBtn">Coffee Pick</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="aboutSection" class="content-section active">
+      <h2>Hi, I’m Dee</h2>
+      <p>
+        I’m based in Baltimore and enjoy building thoughtful, creative projects
+        that blend technology, storytelling, and everyday life.
+      </p>
+    </section>
+
+    <section id="weatherSection" class="content-section">
+      <h2>Baltimore Weather</h2>
+      <div id="weatherResult">Click the Baltimore Weather button to load the forecast.</div>
+    </section>
+
+    <section id="coffeeSection" class="content-section">
+      <h2>Coffee Pick</h2>
+      <div id="coffeeResult">Click the Coffee Pick button to load a drink.</div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
